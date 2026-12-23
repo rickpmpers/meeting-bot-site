@@ -3,7 +3,7 @@
 **Live:** https://meetingbot.selfserved.ai
 
 Public landing page for the Meeting Bot concept — an AI that joins meetings as a
-participant and drives them under a Project Manager, Systems Architect, or Engineer
+participant and drives them under a Project Manager / Scrum Master, Systems Architect, or Engineer
 persona, producing live plans and diagrams as the conversation happens.
 
 Full concept write-up lives in the private [meeting-bot-core](https://github.com/rickpmpers/meeting-bot-core)
